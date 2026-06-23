@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inmersión Wellness — Programa Postural para Odontóloga</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-circle"></span>
+        <span>INMERSIÓN <em>Wellness</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#perfil">Perfil</a></li>
+        <li><a href="#programa">Programa</a></li>
+        <li><a href="#sesiones">Sesiones</a></li>
+        <li><a href="#seguimiento">Seguimiento</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-waves">
+      <svg viewBox="0 0 1440 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path class="wave wave-1" d="M0,100 C360,160 720,40 1080,100 C1260,130 1380,80 1440,90 L1440,200 L0,200 Z"/>
+        <path class="wave wave-2" d="M0,130 C240,80 600,170 960,120 C1200,90 1380,150 1440,130 L1440,200 L0,200 Z"/>
+        <path class="wave wave-3" d="M0,160 C300,130 700,190 1100,150 C1300,130 1400,170 1440,160 L1440,200 L0,200 Z"/>
+      </svg>
+      <div class="hero-orb"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-label">Terapia Manual de Alto Nivel</p>
+      <h1>Tu cuerpo merece<br/><em>restaurarse</em></h1>
+      <p class="hero-sub">Programa personalizado de 8 sesiones para odontólogas.<br/>Postura, movimiento y bienestar integral.</p>
+      <a href="#sesiones" class="btn-primary">Ver mi programa</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Descubrir</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- PERFIL CLÍNICO -->
+  <section class="section perfil-section" id="perfil">
+    <div class="container">
+      <div class="section-label">Evaluación Inicial</div>
+      <h2>Perfil Postural de la Paciente</h2>
+      <p class="section-intro">Como odontóloga, tu cuerpo trabaja bajo tensiones específicas y repetitivas. Antes de tratar, necesitamos entender tu patrón.</p>
+
+      <div class="perfil-grid">
+        <div class="perfil-card" data-index="1">
+          <div class="perfil-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="10" r="5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M24 15 L24 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M17 20 L31 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M24 28 L18 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M24 28 L30 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M18 16 Q12 18 10 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"/>
+            </svg>
+          </div>
+          <h3>Anteposición de Cabeza</h3>
+          <p>La cabeza se proyecta hacia adelante del eje de gravedad. Por cada 2.5 cm de avance, la carga cervical aumenta ~10 kg. En odontología esto es casi universal.</p>
+          <div class="perfil-tag">Zona primaria</div>
+        </div>
+
+        <div class="perfil-card" data-index="2">
+          <div class="perfil-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="10" r="5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M24 15 L24 30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M12 22 Q16 18 24 20 Q32 18 36 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 18 L12 22 L10 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M34 18 L36 22 L38 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Encogimiento de Hombros</h3>
+          <p>Elevación y protracción crónica de la cintura escapular. Activa constantemente el trapecio superior y pectoral menor, inhibiendo los estabilizadores profundos.</p>
+          <div class="perfil-tag">Zona secundaria</div>
+        </div>
+
+        <div class="perfil-card" data-index="3">
+          <div class="perfil-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="10" r="5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M24 15 L24 32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M14 16 Q10 22 14 28 Q18 34 24 32 Q30 34 34 28 Q38 22 34 16" stroke="currentColor" stroke-width="2" fill="rgba(0,168,168,0.12)"/>
+              <path d="M16 20 Q18 16 24 17 Q30 16 32 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"/>
+            </svg>
+          </div>
+          <h3>Trapecio como Roca</h3>
+          <p>Hipertonía severa del trapecio superior bilateral. Músculo en estado de contracción permanente, con puntos gatillo activos que irradian hacia cuello, cráneo y brazo.</p>
+          <div class="perfil-tag">Alta tensión</div>
+        </div>
+
+        <div class="perfil-card" data-index="4">
+          <div class="perfil-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="8" r="4" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M24 12 C22 15 21 18 22 22 C23 26 22 29 24 32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M22 22 Q18 24 16 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M22 22 Q26 24 28 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <ellipse cx="24" cy="17" rx="6" ry="3" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2" fill="rgba(0,168,168,0.08)"/>
+            </svg>
+          </div>
+          <h3>Rigidez Cervical</h3>
+          <p>Restricción de movilidad en articulaciones cervicales C1-C7. La tensión crónica reduce el rango articular, compromete la irrigación cerebral y genera cefaleas tensionales.</p>
+          <div class="perfil-tag">Crónico</div>
+        </div>
+      </div>
+
+      <div class="perfil-nota">
+        <div class="nota-icon">⚕️</div>
+        <div>
+          <strong>Nota del terapeuta:</strong> Estos patrones están íntimamente relacionados. La anteposición craneal es el origen que genera el resto de la cadena disfuncional. El abordaje será sistémico, no síntoma por síntoma.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMA OVERVIEW -->
+  <section class="section programa-section" id="programa">
+    <div class="container">
+      <div class="section-label">Metodología</div>
+      <h2>Un programa construido para ti</h2>
+      <p class="section-intro">No solo masajes. Una transformación postural estructurada en 8 etapas progresivas donde cada sesión construye sobre la anterior.</p>
+
+      <div class="programa-pilares">
+        <div class="pilar">
+          <div class="pilar-num">01</div>
+          <h4>Liberar</h4>
+          <p>Liberación miofascial profunda de las estructuras hiperactivas: trapecio, suboccipitales, escalenos y esternocleidomastoideo.</p>
+        </div>
+        <div class="pilar-divider"></div>
+        <div class="pilar">
+          <div class="pilar-num">02</div>
+          <h4>Reprogramar</h4>
+          <p>Activación de músculos inhibidos: flexores cervicales profundos, serrato anterior, trapecio inferior. La postura se construye desde adentro.</p>
+        </div>
+        <div class="pilar-divider"></div>
+        <div class="pilar">
+          <div class="pilar-num">03</div>
+          <h4>Integrar</h4>
+          <p>Movimientos funcionales, autocuidado ergonómico para la clínica dental y patrones de movimiento que sostengan los cambios entre sesiones.</p>
+        </div>
+        <div class="pilar-divider"></div>
+        <div class="pilar">
+          <div class="pilar-num">04</div>
+          <h4>Mantener</h4>
+          <p>Fotografías comparativas de progreso, autoevaluación postural y rutinas de mantenimiento para la vida profesional diaria.</p>
+        </div>
+      </div>
+
+      <div class="programa-info-grid">
+        <div class="info-card">
+          <div class="info-num">8</div>
+          <div class="info-label">Sesiones totales</div>
+        </div>
+        <div class="info-card">
+          <div class="info-num">60–75'</div>
+          <div class="info-label">Por sesión</div>
+        </div>
+        <div class="info-card">
+          <div class="info-num">4</div>
+          <div class="info-label">Zonas de intervención</div>
+        </div>
+        <div class="info-card">
+          <div class="info-num">100%</div>
+          <div class="info-label">Personalizado</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SESIONES -->
+  <section class="section sesiones-section" id="sesiones">
+    <div class="container">
+      <div class="section-label">Plan de Trabajo</div>
+      <h2>Las 8 Sesiones</h2>
+      <p class="section-intro">Cada sesión tiene un foco específico, técnicas definidas y ejercicios para casa. Así avanzamos de forma segura y medible.</p>
+
+      <div class="sesiones-list">
+
+        <!-- Sesión 1 -->
+        <div class="sesion-card" id="sesion-1">
+          <div class="sesion-header">
+            <div class="sesion-num">01</div>
+            <div class="sesion-info">
+              <div class="sesion-badge fase-diagnostico">Diagnóstico</div>
+              <h3>Evaluación Postural + Primera Intervención</h3>
+            </div>
+            <div class="sesion-estado" data-sesion="1">
+              <button class="btn-completar" onclick="marcarSesion(1)">
+                <span class="check-icon">✓</span>
+                <span class="btn-text">Marcar completada</span>
+              </button>
+            </div>
+          </div>
+          <div class="sesion-body">
+            <div class="sesion-col">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Fotografía postural inicial (frontal, lateral, posterior)</li>
+                <li>Evaluación de rangos cervicales activos y pasivos</li>
+                <li>Palpación diagnóstica: mapeo de puntos gatillo</li>
+                <li>Primera liberación del trapecio superior bilateral</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🤲 Técnicas</h4>
+              <ul>
+                <li>Técnica neuromuscular (NMT) en trapecio</li>
+                <li>Inhibición isquémica de puntos gatillo C1-C4</li>
+                <li>Tracción cervical manual suave</li>
+                <li>Respiración diafragmática inicial</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🏠 Para casa</h4>
+              <ul>
+                <li>Ejercicio de retracción cervical (chin tuck) × 3 series</li>
+                <li>Estiramiento lateral del cuello × 30s cada lado</li>
+                <li>Evitar dormir boca abajo esta semana</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sesion-video">
+            <div class="video-card">
+              <div class="video-thumb">
+                <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="rgba(0,168,168,0.1)"/><circle cx="40" cy="25" r="12" fill="rgba(0,168,168,0.3)"/><polygon points="37,20 37,30 48,25" fill="#00a8a8"/></svg>
+              </div>
+              <div class="video-info">
+                <strong>Chin Tuck Cervical</strong>
+                <p>Técnica fundamental para restaurar la alineación cervical. Aprende a hacerlo correctamente.</p>
+                <a href="https://www.youtube.com/results?search_query=chin+tuck+cervical+postura" target="_blank" class="video-link">Ver tutorial →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sesión 2 -->
+        <div class="sesion-card" id="sesion-2">
+          <div class="sesion-header">
+            <div class="sesion-num">02</div>
+            <div class="sesion-info">
+              <div class="sesion-badge fase-liberacion">Liberación profunda</div>
+              <h3>Suboccipitales y Base del Cráneo</h3>
+            </div>
+            <div class="sesion-estado" data-sesion="2">
+              <button class="btn-completar" onclick="marcarSesion(2)">
+                <span class="check-icon">✓</span>
+                <span class="btn-text">Marcar completada</span>
+              </button>
+            </div>
+          </div>
+          <div class="sesion-body">
+            <div class="sesion-col">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Liberación del grupo muscular suboccipital (recto posterior, oblicuo superior e inferior)</li>
+                <li>Descompresión de la charnela cráneo-cervical</li>
+                <li>Reducción de cefaleas tensionales</li>
+                <li>Trabajo en ATM si hay tensión mandibular asociada</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🤲 Técnicas</h4>
+              <ul>
+                <li>Inhibición suboccipital bilateral (posición de cráneo)</li>
+                <li>Liberación de la fascia cervical posterior</li>
+                <li>Técnica de músculo-energía en flexión/extensión</li>
+                <li>Masaje intraoral (ATM) si está indicado</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🏠 Para casa</h4>
+              <ul>
+                <li>Auto-inhibición suboccipital con pelotas de tenis × 10 min</li>
+                <li>Ejercicios oculomotores para re-educar la posición de cabeza</li>
+                <li>Ergonomía dental: ajuste de la silla y altura del paciente</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sesion-video">
+            <div class="video-card">
+              <div class="video-thumb">
+                <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="rgba(0,168,168,0.1)"/><circle cx="40" cy="25" r="12" fill="rgba(0,168,168,0.3)"/><polygon points="37,20 37,30 48,25" fill="#00a8a8"/></svg>
+              </div>
+              <div class="video-info">
+                <strong>Inhibición Suboccipital en Casa</strong>
+                <p>Técnica de automasaje con pelotas para liberar la base del cráneo y reducir cefaleas.</p>
+                <a href="https://www.youtube.com/results?search_query=suboccipital+release+tennis+ball+self+massage" target="_blank" class="video-link">Ver tutorial →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sesión 3 -->
+        <div class="sesion-card" id="sesion-3">
+          <div class="sesion-header">
+            <div class="sesion-num">03</div>
+            <div class="sesion-info">
+              <div class="sesion-badge fase-liberacion">Liberación profunda</div>
+              <h3>Cintura Escapular y Escalenos</h3>
+            </div>
+            <div class="sesion-estado" data-sesion="3">
+              <button class="btn-completar" onclick="marcarSesion(3)">
+                <span class="check-icon">✓</span>
+                <span class="btn-text">Marcar completada</span>
+              </button>
+            </div>
+          </div>
+          <div class="sesion-body">
+            <div class="sesion-col">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Liberación del pectoral menor y coracobraquial</li>
+                <li>Desactivación de escalenos (respiración accesoria)</li>
+                <li>Movilización de la articulación glenohumeral</li>
+                <li>Inicio de activación del serrato anterior</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🤲 Técnicas</h4>
+              <ul>
+                <li>Liberación del pectoral menor en decúbito supino</li>
+                <li>Técnica de estiramiento activo (ART) en escalenos</li>
+                <li>Movilización escapular rítmica</li>
+                <li>Trabajo neuromuscular en trapecio medio e inferior</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🏠 Para casa</h4>
+              <ul>
+                <li>Estiramiento del pectoral menor en el marco de la puerta</li>
+                <li>Activación serrato: wall slide × 3 × 12</li>
+                <li>Respiración diafragmática costal × 10 min diarios</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sesion-video">
+            <div class="video-card">
+              <div class="video-thumb">
+                <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="rgba(0,168,168,0.1)"/><circle cx="40" cy="25" r="12" fill="rgba(0,168,168,0.3)"/><polygon points="37,20 37,30 48,25" fill="#00a8a8"/></svg>
+              </div>
+              <div class="video-info">
+                <strong>Wall Slide para el Serrato</strong>
+                <p>Activa el músculo más importante para corregir el encogimiento de hombros y fijar la escápula.</p>
+                <a href="https://www.youtube.com/results?search_query=wall+slide+serrato+anterior+activacion+escapula" target="_blank" class="video-link">Ver tutorial →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sesión 4 -->
+        <div class="sesion-card" id="sesion-4">
+          <div class="sesion-header">
+            <div class="sesion-num">04</div>
+            <div class="sesion-info">
+              <div class="sesion-badge fase-reeducacion">Re-educación</div>
+              <h3>Flexores Cervicales Profundos</h3>
+            </div>
+            <div class="sesion-estado" data-sesion="4">
+              <button class="btn-completar" onclick="marcarSesion(4)">
+                <span class="check-icon">✓</span>
+                <span class="btn-text">Marcar completada</span>
+              </button>
+            </div>
+          </div>
+          <div class="sesion-body">
+            <div class="sesion-col">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Evaluar y activar longus colli y longus capitis</li>
+                <li>Reprogramar el patrón de estabilización cervical profunda</li>
+                <li>Reducir la compensación del esternocleidomastoideo</li>
+                <li>Primera evaluación visual de cambios posturales</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🤲 Técnicas</h4>
+              <ul>
+                <li>Liberación del esternocleidomastoideo (técnica transversal)</li>
+                <li>Masaje profundo columna cervical anterior</li>
+                <li>Ejercicios de activación cervical profunda guiados</li>
+                <li>Fotografía comparativa Sesión 1 vs 4</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🏠 Para casa</h4>
+              <ul>
+                <li>Ejercicio CCFT (Cranio-Cervical Flexion Test) nivel 1 y 2</li>
+                <li>Chin tuck progresivo con resistencia manual</li>
+                <li>Revisar posición al usar el celular (el gran saboteador)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sesion-video">
+            <div class="video-card">
+              <div class="video-thumb">
+                <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="rgba(0,168,168,0.1)"/><circle cx="40" cy="25" r="12" fill="rgba(0,168,168,0.3)"/><polygon points="37,20 37,30 48,25" fill="#00a8a8"/></svg>
+              </div>
+              <div class="video-info">
+                <strong>Flexores Cervicales Profundos</strong>
+                <p>Cómo activar los músculos que realmente sostienen tu cabeza sin sobrecargar el cuello.</p>
+                <a href="https://www.youtube.com/results?search_query=deep+neck+flexors+activation+longus+colli+exercises" target="_blank" class="video-link">Ver tutorial →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sesión 5 -->
+        <div class="sesion-card" id="sesion-5">
+          <div class="sesion-header">
+            <div class="sesion-num">05</div>
+            <div class="sesion-info">
+              <div class="sesion-badge fase-reeducacion">Re-educación</div>
+              <h3>Cadena Posterior y Columna Dorsal</h3>
+            </div>
+            <div class="sesion-estado" data-sesion="5">
+              <button class="btn-completar" onclick="marcarSesion(5)">
+                <span class="check-icon">✓</span>
+                <span class="btn-text">Marcar completada</span>
+              </button>
+            </div>
+          </div>
+          <div class="sesion-body">
+            <div class="sesion-col">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Movilización de la columna dorsal (la gran olvidada)</li>
+                <li>Liberación de la fascia toracolumbar</li>
+                <li>Activar extensores dorsales y trapecio inferior</li>
+                <li>Trabajar la conexión dorsal-cervical</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🤲 Técnicas</h4>
+              <ul>
+                <li>Técnica HVLA suave en columna dorsal (si indicado)</li>
+                <li>Liberación de articulaciones costo-vertebrales</li>
+                <li>Masaje profundo paravertebral D1-D8</li>
+                <li>Movilización en foam roller guiada</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🏠 Para casa</h4>
+              <ul>
+                <li>Extensiones dorsales en foam roller × 5 min diarios</li>
+                <li>Ejercicio "T-Spine rotation" en decúbito lateral</li>
+                <li>Postura de diamante para apertura torácica</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sesion-video">
+            <div class="video-card">
+              <div class="video-thumb">
+                <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="rgba(0,168,168,0.1)"/><circle cx="40" cy="25" r="12" fill="rgba(0,168,168,0.3)"/><polygon points="37,20 37,30 48,25" fill="#00a8a8"/></svg>
+              </div>
+              <div class="video-info">
+                <strong>Movilización Dorsal con Foam Roller</strong>
+                <p>Abre la columna dorsal y corrige la hipercifosis. Fundamental para liberar el cuello.</p>
+                <a href="https://www.youtube.com/results?search_query=foam+roller+thoracic+spine+mobilization+postura" target="_blank" class="video-link">Ver tutorial →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sesión 6 -->
+        <div class="sesion-card" id="sesion-6">
+          <div class="sesion-header">
+            <div class="sesion-num">06</div>
+            <div class="sesion-info">
+              <div class="sesion-badge fase-integracion">Integración</div>
+              <h3>Ergonomía Dental + Patrones de Movimiento</h3>
+            </div>
+            <div class="sesion-estado" data-sesion="6">
+              <button class="btn-completar" onclick="marcarSesion(6)">
+                <span class="check-icon">✓</span>
+                <span class="btn-text">Marcar completada</span>
+              </button>
+            </div>
+          </div>
+          <div class="sesion-body">
+            <div class="sesion-col">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Mapear tus gestos profesionales con carga postural</li>
+                <li>Re-educar la postura sentada al atender pacientes</li>
+                <li>Masaje específico según hallazgos de la semana</li>
+                <li>Trabajo de conciencia propioceptiva</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🤲 Técnicas</h4>
+              <ul>
+                <li>Masaje de mantenimiento + trabajo de nuevas compensaciones</li>
+                <li>Técnicas de PNF para integración del movimiento</li>
+                <li>Entrenamiento de conciencia postural en bipedestación</li>
+                <li>Visualización de la postura neutral</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🏠 Para casa</h4>
+              <ul>
+                <li>Checklist de ergonomía dental (adjunto en recursos)</li>
+                <li>Micropausas cada 30 min en la clínica</li>
+                <li>Rutina de 5 minutos post-trabajo</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sesion-video">
+            <div class="video-card">
+              <div class="video-thumb">
+                <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="rgba(0,168,168,0.1)"/><circle cx="40" cy="25" r="12" fill="rgba(0,168,168,0.3)"/><polygon points="37,20 37,30 48,25" fill="#00a8a8"/></svg>
+              </div>
+              <div class="video-info">
+                <strong>Ergonomía para Odontólogas</strong>
+                <p>Los errores más comunes al atender pacientes y cómo corregirlos sin sacrificar tu trabajo.</p>
+                <a href="https://www.youtube.com/results?search_query=ergonomia+odontologia+postura+dentista" target="_blank" class="video-link">Ver tutorial →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sesión 7 -->
+        <div class="sesion-card" id="sesion-7">
+          <div class="sesion-header">
+            <div class="sesion-num">07</div>
+            <div class="sesion-info">
+              <div class="sesion-badge fase-integracion">Integración</div>
+              <h3>Fortalecimiento y Estabilidad Global</h3>
+            </div>
+            <div class="sesion-estado" data-sesion="7">
+              <button class="btn-completar" onclick="marcarSesion(7)">
+                <span class="check-icon">✓</span>
+                <span class="btn-text">Marcar completada</span>
+              </button>
+            </div>
+          </div>
+          <div class="sesion-body">
+            <div class="sesion-col">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Fortalecer trapecio inferior, romboides y serrato anterior</li>
+                <li>Integrar core como base de la postura cervical</li>
+                <li>Refinar los cambios posturales logrados</li>
+                <li>Preparar al sistema para el mantenimiento autónomo</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🤲 Técnicas</h4>
+              <ul>
+                <li>Masaje de mantenimiento express (30 min)</li>
+                <li>Ejercicios de estabilización cervical con carga</li>
+                <li>Trabajo de cadenas musculares funcionales</li>
+                <li>Evaluación del progreso con test de resistencia</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🏠 Para casa</h4>
+              <ul>
+                <li>Rutina completa de 15 minutos (entregada en sesión)</li>
+                <li>Banda elástica para trapecio inferior e inferior</li>
+                <li>Plancha modificada × 3 × 20s para estabilidad global</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sesion-video">
+            <div class="video-card">
+              <div class="video-thumb">
+                <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="rgba(0,168,168,0.1)"/><circle cx="40" cy="25" r="12" fill="rgba(0,168,168,0.3)"/><polygon points="37,20 37,30 48,25" fill="#00a8a8"/></svg>
+              </div>
+              <div class="video-info">
+                <strong>Rutina de Fortalecimiento Postural</strong>
+                <p>Los 5 ejercicios esenciales para mantener los cambios logrados durante el programa.</p>
+                <a href="https://www.youtube.com/results?search_query=trapecio+inferior+serrato+romboides+ejercicios+postura" target="_blank" class="video-link">Ver tutorial →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sesión 8 -->
+        <div class="sesion-card sesion-final" id="sesion-8">
+          <div class="sesion-header">
+            <div class="sesion-num">08</div>
+            <div class="sesion-info">
+              <div class="sesion-badge fase-cierre">Cierre del programa</div>
+              <h3>Evaluación Final y Plan de Mantenimiento</h3>
+            </div>
+            <div class="sesion-estado" data-sesion="8">
+              <button class="btn-completar" onclick="marcarSesion(8)">
+                <span class="check-icon">✓</span>
+                <span class="btn-text">Marcar completada</span>
+              </button>
+            </div>
+          </div>
+          <div class="sesion-body">
+            <div class="sesion-col">
+              <h4>🎯 Objetivos</h4>
+              <ul>
+                <li>Fotografía postural final comparada con sesión 1</li>
+                <li>Reevaluación de rangos cervicales y test funcionales</li>
+                <li>Masaje de cierre de alta intensidad</li>
+                <li>Entrega del plan de mantenimiento personalizado</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>🤲 Técnicas</h4>
+              <ul>
+                <li>Sesión de masaje completa: 60 minutos</li>
+                <li>Técnicas de cierre miofascial</li>
+                <li>Evaluación comparativa objetiva</li>
+                <li>Conversación sobre resultados y siguientes pasos</li>
+              </ul>
+            </div>
+            <div class="sesion-col">
+              <h4>✨ Entregables</h4>
+              <ul>
+                <li>Fotos antes y después con análisis postural</li>
+                <li>Rutina de 15 min para toda la vida</li>
+                <li>Guía de ergonomía dental personalizada</li>
+                <li>Recomendaciones de seguimiento (frecuencia de mantenimiento)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /sesiones-list -->
+    </div>
+  </section>
+
+  <!-- SEGUIMIENTO VISUAL -->
+  <section class="section seguimiento-section" id="seguimiento">
+    <div class="container">
+      <div class="section-label">Tu Progreso</div>
+      <h2>Seguimiento de Sesiones</h2>
+      <p class="section-intro">Marca cada sesión completada para visualizar tu avance. El progreso se guarda en tu dispositivo.</p>
+
+      <div class="tracker-container">
+        <div class="tracker-progress-bar">
+          <div class="tracker-bar-fill" id="progressBar"></div>
+        </div>
+        <div class="tracker-text" id="progressText">0 de 8 sesiones completadas</div>
+
+        <div class="tracker-grid" id="trackerGrid">
+          <!-- generado por JS -->
+        </div>
+
+        <div class="tracker-logro" id="trackerLogro" style="display:none">
+          <div class="logro-icon">🌊</div>
+          <h3>¡Programa completado!</h3>
+          <p>Has transformado tu postura. Sigue con tu rutina de mantenimiento y agenda tu sesión de seguimiento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section class="section recursos-section" id="recursos">
+    <div class="container">
+      <div class="section-label">Material de Apoyo</div>
+      <h2>Recursos del Programa</h2>
+
+      <div class="recursos-grid">
+        <div class="recurso-card">
+          <div class="recurso-icon">📋</div>
+          <h4>Checklist de Ergonomía Dental</h4>
+          <p>Lista de verificación para revisar tu postura antes, durante y después de cada jornada clínica.</p>
+          <div class="recurso-contenido">
+            <ul>
+              <li>Altura del sillón dental ajustada a tus caderas</li>
+              <li>Monitor de paciente a 0–15° bajo la línea de ojos</li>
+              <li>Brazos cerca del cuerpo al trabajar</li>
+              <li>Pies apoyados completamente en el suelo</li>
+              <li>Espalda apoyada en el respaldo cuando sea posible</li>
+              <li>Lupa dental correctamente calibrada a tu postura</li>
+              <li>Micropausa postural cada 30 minutos</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="recurso-card">
+          <div class="recurso-icon">🔁</div>
+          <h4>Rutina Diaria Post-Clínica</h4>
+          <p>5 minutos al terminar tu jornada laboral. Sin excusas, máximo beneficio.</p>
+          <div class="recurso-contenido">
+            <ol>
+              <li>Chin tuck × 10 repeticiones</li>
+              <li>Rotación cervical activa × 10 a cada lado</li>
+              <li>Estiramiento trapecio: 30 segundos cada lado</li>
+              <li>Apertura de pecho en marco de puerta × 2</li>
+              <li>Respiración diafragmática × 5 respiraciones profundas</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="recurso-card">
+          <div class="recurso-icon">📸</div>
+          <h4>Protocolo Fotográfico</h4>
+          <p>Cómo tomar las fotos de seguimiento para comparar tu evolución postural con precisión.</p>
+          <div class="recurso-contenido">
+            <ul>
+              <li>Misma ropa ajustada (o sin camisa) en todas las sesiones</li>
+              <li>Misma pared o fondo neutro de contraste</li>
+              <li>Cámara a la altura de la cintura, a 2 metros</li>
+              <li>Vista frontal, lateral derecha, lateral izquierda, posterior</li>
+              <li>Posición relajada, no "posando"</li>
+              <li>Tomadas al inicio de la sesión, sin haber calentado</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="recurso-card">
+          <div class="recurso-icon">💧</div>
+          <h4>Señales de Progreso</h4>
+          <p>Cambios que deberías notar semana a semana. No todos son inmediatos, pero sí graduales.</p>
+          <div class="recurso-contenido">
+            <ul>
+              <li>Semanas 1-2: Menos tensión al final del día</li>
+              <li>Semanas 2-3: Menor frecuencia de cefaleas</li>
+              <li>Semanas 3-4: Mayor conciencia postural espontánea</li>
+              <li>Semanas 5-6: Hombros visiblemente más bajos en reposo</li>
+              <li>Semanas 6-7: La postura se siente "natural" y no forzada</li>
+              <li>Semana 8: Cambio visible en fotografía comparativa</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-circle small"></span>
+          <div>
+            <strong>INMERSIÓN Wellness</strong>
+            <p>Terapia manual especializada</p>
+          </div>
+        </div>
+        <div class="footer-tagline">
+          <em>"Tu cuerpo tiene memoria. Le enseñamos a recordar cómo estar bien."</em>
+        </div>
+      </div>
+      <div class="footer-copy">© 2025 Inmersión Wellness · Programa Postural para Odontóloga</div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
